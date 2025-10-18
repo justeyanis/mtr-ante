@@ -151,7 +151,7 @@ public class ObjReader
             boolean finished = false;
             while(line.endsWith("\\"))
             {
-                line = line.substring(0, line.length() - 2);
+                line = line.substring(0, line.length() - 1);
                 String nextLine = reader.readLine();
                 if (nextLine == null)
                 {
